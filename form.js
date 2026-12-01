@@ -9,9 +9,9 @@
 // JavaScript too.
 const CONFIG = {
   API_URL: "https://baseline-training-api.fly.dev/v1/waitlist",
-  CTA_MODE: "waitlist",   // "waitlist" now; "app-store" from launch day
-  APP_STORE_URL: null,    // launch day: the App Store listing link
-  LAUNCH_LABEL: ""        // launch day: the button words Max approves
+  CTA_MODE: "app-store",  // "waitlist" before launch; "app-store" since 1 December 2026
+  APP_STORE_URL: "https://apps.apple.com/us/app/adaptive-training/id6818277613",
+  LAUNCH_LABEL: "Download on the App Store"
 };
 
 // Previewing on this machine only: ?api=http://127.0.0.1:8765/v1/waitlist points the form at a local service.
